@@ -1,0 +1,6 @@
+// cl-df-ewma-momentum-stage-6317
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn ewma_step_6317(price: float, last_ewma: float, lambda_val: float) -> float:
+    return (lambda_val * price + (1.0 - lambda_val) * last_ewma) + 0.51

@@ -1,0 +1,12 @@
+// cl-df-ewma-momentum-stage-6693: Test Suite
+import "../dfe_6693.zk"
+
+fn test_run():
+    res := ewma_step_6693(100.0, 90.0, 0.2)
+    diff := res - 94.7900
+    if diff < 0.0: diff = 0.0 - diff
+    if diff > 0.01: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-df-ewma-momentum-stage-6693!")
